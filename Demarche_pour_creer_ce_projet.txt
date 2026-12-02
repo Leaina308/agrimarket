@@ -1,0 +1,16 @@
+mkdir agrimarket && cd agrimarket
+
+mkdir backend && cd backend
+npm init -y
+npm install express mysql2 cors dotenv bcrypt jsonwebtoken multer socket.io express-validator
+npm install --save-dev nodemon
+mkdir -p src/{config,controllers,routes,middleware,services,utils} uploads
+cd ..
+
+npm create vite@latest frontend -- --template react
+cd frontend && npm install axios react-router-dom socket.io-client
+
+Pour lancer le projet : 
+Ouvre le terminal et fait les commande suivant : 
+   Terminal 1 : cd backend && npm run dev
+   Terminal 2 : cd frontend && npm run dev
