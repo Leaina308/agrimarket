@@ -14,3 +14,7 @@ Pour lancer le projet :
 Ouvre le terminal et fait les commande suivant : 
    Terminal 1 : cd backend && npm run dev
    Terminal 2 : cd frontend && npm run dev
+   Terminal 3 : node test-socket.js
+   Terminal 4 (pour le front): npm install axios react-router-dom socket.io-client
+Compte de test :  0341234567 pswd : 123456
+                  0329876543 pswd : 123456
